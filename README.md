@@ -1,2 +1,23 @@
-# ai-daily-lab
-One small, working AI / ML / computer vision experiment every day: code, results and a short explanation.
+# AI Daily Lab
+
+One small, working AI / ML / computer vision experiment every day: code, a result image and a short takeaway.
+Every day runs on a laptop CPU in a couple of minutes, so anyone can reproduce it.
+
+**Author:** [Maxim Kirik](https://github.com/Mkirik1), AI / ML engineer, Astana.
+Experiments are built together with Claude (Anthropic) as an AI pair programmer; commits are marked as co-authored.
+
+## Index
+
+| Day | Topic | Result |
+|---|---|---|
+| 001 | [Digits: classifier shootout](days/001-digits-classifier-shootout) | SVM 98.0% accuracy |
+
+## Run any day
+
+```bash
+pip install -r requirements.txt
+cd days/001-digits-classifier-shootout
+python main.py
+```
+
+Upcoming topics are in [PLAN.md](PLAN.md).
