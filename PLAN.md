@@ -5,7 +5,7 @@ Each day must run on CPU in under ~2 minutes, use only pip packages and built-in
 (scikit-learn datasets, OpenCV sample images, generated data), and save at least one result image.
 
 - [x] 001 Digits: classifier shootout (logistic regression vs SVM vs random forest, confusion matrix)
-- [ ] 002 Edge detection compared: Sobel vs Canny vs Laplacian on a synthetic scene
+- [x] 002 Edge detection compared: Sobel vs Canny vs Laplacian on a synthetic scene
 - [ ] 003 K-means colour quantisation of an image
 - [ ] 004 PCA on handwritten digits: how many components keep 95% variance
 - [ ] 005 Tiny neural network from scratch in NumPy (XOR and moons)

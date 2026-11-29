@@ -10,6 +10,7 @@ Every day runs on a laptop CPU in a couple of minutes, so anyone can reproduce i
 | Day | Topic | Result |
 |---|---|---|
 | 001 | [Digits: classifier shootout](days/001-digits-classifier-shootout) | SVM 98.0% accuracy |
+| 002 | [Edge detection: Sobel vs Canny vs Laplacian](days/002-edge-detection-compared) | Sobel F1 0.96 at σ=40 noise; Canny drops to 0.20 |
 
 ## Run any day
 
