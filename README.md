@@ -13,6 +13,7 @@ Experiments are built together with Claude (Anthropic) as an AI pair programmer;
 | 001 | [Digits: classifier shootout](days/001-digits-classifier-shootout) | SVM 98.0% accuracy |
 | 002 | [Edge detection: Sobel vs Canny vs Laplacian](days/002-edge-detection-compared) | Sobel F1 0.96 at σ=40 noise; Canny drops to 0.20 |
 | 003 | [K-means colour quantisation](days/003-kmeans-colour-quantisation) | 32 colours: 27.7 dB PSNR at 21% of raw size |
+| 004 | [PCA on digits: components for 95% variance](days/004-pca-digits-variance) | 28 of 64 components keep 95% variance, 96.1% accuracy |
 
 ## Run any day
 
