@@ -14,6 +14,7 @@ Experiments are built together with Claude (Anthropic) as an AI pair programmer;
 | 002 | [Edge detection: Sobel vs Canny vs Laplacian](days/002-edge-detection-compared) | Sobel F1 0.96 at σ=40 noise; Canny drops to 0.20 |
 | 003 | [K-means colour quantisation](days/003-kmeans-colour-quantisation) | 32 colours: 27.7 dB PSNR at 21% of raw size |
 | 004 | [PCA on digits: components for 95% variance](days/004-pca-digits-variance) | 28 of 64 components keep 95% variance, 96.1% accuracy |
+| 005 | [Tiny neural network from scratch in NumPy](days/005-numpy-neural-net) | XOR solved; moons 94.3% test vs 84.7% logistic |
 
 ## Run any day
 
