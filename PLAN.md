@@ -8,7 +8,7 @@ Each day must run on CPU in under ~2 minutes, use only pip packages and built-in
 - [x] 002 Edge detection compared: Sobel vs Canny vs Laplacian on a synthetic scene
 - [x] 003 K-means colour quantisation of an image
 - [x] 004 PCA on handwritten digits: how many components keep 95% variance
-- [ ] 005 Tiny neural network from scratch in NumPy (XOR and moons)
+- [x] 005 Tiny neural network from scratch in NumPy (XOR and moons)
 - [ ] 006 Hough transform: finding lines and circles
 - [ ] 007 Image augmentation gallery with OpenCV (flip, rotate, blur, noise, colour jitter)
 - [ ] 008 Decision boundaries of 5 classifiers on toy data
