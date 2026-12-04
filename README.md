@@ -16,6 +16,7 @@ Experiments are built together with Claude (Anthropic) as an AI pair programmer;
 | 004 | [PCA on digits: components for 95% variance](days/004-pca-digits-variance) | 28 of 64 components keep 95% variance, 96.1% accuracy |
 | 005 | [Tiny neural network from scratch in NumPy](days/005-numpy-neural-net) | XOR solved; moons 94.3% test vs 84.7% logistic |
 | 006 | [Hough transform: lines and circles](days/006-hough-lines-circles) | all 9 shapes found up to σ=60 noise; 364 false detections at σ=120 |
+| 007 | [Image augmentation gallery with OpenCV](days/007-augmentation-gallery) | 150 digits: robustness to rotate+blur+noise 77.2% → 88.4% with augmentation |
 
 ## Run any day
 
