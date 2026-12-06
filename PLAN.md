@@ -12,7 +12,7 @@ Each day must run on CPU in under ~2 minutes, use only pip packages and built-in
 - [x] 006 Hough transform: finding lines and circles
 - [x] 007 Image augmentation gallery with OpenCV (flip, rotate, blur, noise, colour jitter)
 - [x] 008 Decision boundaries of 5 classifiers on toy data
-- [ ] 009 Optical flow (Farneback) on a generated moving-shapes video
+- [x] 009 Optical flow (Farneback) on a generated moving-shapes video
 - [ ] 010 Anomaly detection with Isolation Forest on sensor-like data (IIoT)
 - [ ] 011 Template matching: find a pattern in an image
 - [ ] 012 t-SNE vs UMAP-style views of digits (t-SNE only if UMAP not installed)
