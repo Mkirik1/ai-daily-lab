@@ -19,6 +19,7 @@ Experiments are built together with Claude (Anthropic) as an AI pair programmer;
 | 007 | [Image augmentation gallery with OpenCV](days/007-augmentation-gallery) | 150 digits: robustness to rotate+blur+noise 77.2% → 88.4% with augmentation |
 | 008 | [Decision boundaries of 5 classifiers](days/008-decision-boundaries) | RBF SVM best all-rounder (0.914 mean); logistic falls to 0.41 on circles |
 | 009 | [Optical flow (Farneback) on moving shapes](days/009-optical-flow-farneback) | 0.07 px EPE on moving objects (clean); 2.1 px over all pixels at noise σ=40 |
+| 010 | [Anomaly detection with Isolation Forest (IIoT)](days/010-isolation-forest-iiot) | AUC 0.931 vs 0.717 z-score; window features lift stuck-sensor recall 0.12 → 0.53 |
 
 ## Run any day
 
