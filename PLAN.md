@@ -14,7 +14,7 @@ Each day must run on CPU in under ~2 minutes, use only pip packages and built-in
 - [x] 008 Decision boundaries of 5 classifiers on toy data
 - [x] 009 Optical flow (Farneback) on a generated moving-shapes video
 - [x] 010 Anomaly detection with Isolation Forest on sensor-like data (IIoT)
-- [ ] 011 Template matching: find a pattern in an image
+- [x] 011 Template matching: find a pattern in an image
 - [ ] 012 t-SNE vs UMAP-style views of digits (t-SNE only if UMAP not installed)
 - [ ] 013 Gradient descent visualised: SGD, momentum, Adam on a 2D loss surface
 - [ ] 014 Contours and shape classification (circle / square / triangle)

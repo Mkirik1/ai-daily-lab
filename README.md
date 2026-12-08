@@ -20,6 +20,7 @@ Experiments are built together with Claude (Anthropic) as an AI pair programmer;
 | 008 | [Decision boundaries of 5 classifiers](days/008-decision-boundaries) | RBF SVM best all-rounder (0.914 mean); logistic falls to 0.41 on circles |
 | 009 | [Optical flow (Farneback) on moving shapes](days/009-optical-flow-farneback) | 0.07 px EPE on moving objects (clean); 2.1 px over all pixels at noise σ=40 |
 | 010 | [Anomaly detection with Isolation Forest (IIoT)](days/010-isolation-forest-iiot) | AUC 0.931 vs 0.717 z-score; window features lift stuck-sensor recall 0.12 → 0.53 |
+| 011 | [Template matching: find a pattern in an image](days/011-template-matching) | CCOEFF_NORMED keeps ≥0.85 hit rate under every lighting change; multi-scale search lifts ±30% scale hits 0% → 100% |
 
 ## Run any day
 
