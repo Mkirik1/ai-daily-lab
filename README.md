@@ -22,6 +22,7 @@ Experiments are built together with Claude (Anthropic) as an AI pair programmer;
 | 010 | [Anomaly detection with Isolation Forest (IIoT)](days/010-isolation-forest-iiot) | AUC 0.931 vs 0.717 z-score; window features lift stuck-sensor recall 0.12 → 0.53 |
 | 011 | [Template matching: find a pattern in an image](days/011-template-matching) | CCOEFF_NORMED keeps ≥0.85 hit rate under every lighting change; multi-scale search lifts ±30% scale hits 0% → 100% |
 | 012 | [2D views of digits: PCA vs t-SNE](days/012-tsne-digits) | t-SNE keeps 95.4% 5-NN accuracy in 2D (trust 0.986) vs 51.4% for PCA; perplexity 5–50 barely matters |
+| 013 | [Gradient descent visualised: SGD, momentum, Adam](days/013-optimizers-2d) | Rosenbrock with noisy gradients: SGD stalls at loss 0.46, momentum and Adam reach ~1.6e-3; Adam hits 1e-3 in 5/5 runs |
 
 ## Run any day
 

@@ -16,7 +16,7 @@ Each day must run on CPU in under ~2 minutes, use only pip packages and built-in
 - [x] 010 Anomaly detection with Isolation Forest on sensor-like data (IIoT)
 - [x] 011 Template matching: find a pattern in an image
 - [x] 012 t-SNE vs UMAP-style views of digits (t-SNE only if UMAP not installed)
-- [ ] 013 Gradient descent visualised: SGD, momentum, Adam on a 2D loss surface
+- [x] 013 Gradient descent visualised: SGD, momentum, Adam on a 2D loss surface
 - [ ] 014 Contours and shape classification (circle / square / triangle)
 - [ ] 015 Time-series forecasting baseline: naive vs moving average vs linear model
 - [ ] 016 Image denoising: Gaussian, median, bilateral, non-local means compared
