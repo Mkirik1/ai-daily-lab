@@ -23,6 +23,7 @@ Experiments are built together with Claude (Anthropic) as an AI pair programmer;
 | 011 | [Template matching: find a pattern in an image](days/011-template-matching) | CCOEFF_NORMED keeps ≥0.85 hit rate under every lighting change; multi-scale search lifts ±30% scale hits 0% → 100% |
 | 012 | [2D views of digits: PCA vs t-SNE](days/012-tsne-digits) | t-SNE keeps 95.4% 5-NN accuracy in 2D (trust 0.986) vs 51.4% for PCA; perplexity 5–50 barely matters |
 | 013 | [Gradient descent visualised: SGD, momentum, Adam](days/013-optimizers-2d) | Rosenbrock with noisy gradients: SGD stalls at loss 0.46, momentum and Adam reach ~1.6e-3; Adam hits 1e-3 in 5/5 runs |
+| 014 | [Contours and shape classification](days/014-contour-shapes) | Contour features + random forest: 1.000 clean / 0.818 at noise std 200 vs 0.947 / 0.654 for the corner-count rule |
 
 ## Run any day
 
