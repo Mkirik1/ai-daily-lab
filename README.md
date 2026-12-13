@@ -25,6 +25,7 @@ Experiments are built together with Claude (Anthropic) as an AI pair programmer;
 | 013 | [Gradient descent visualised: SGD, momentum, Adam](days/013-optimizers-2d) | Rosenbrock with noisy gradients: SGD stalls at loss 0.46, momentum and Adam reach ~1.6e-3; Adam hits 1e-3 in 5/5 runs |
 | 014 | [Contours and shape classification](days/014-contour-shapes) | Contour features + random forest: 1.000 clean / 0.818 at noise std 200 vs 0.947 / 0.654 for the corner-count rule |
 | 015 | [Time-series forecasting baselines](days/015-forecasting-baselines) | 24 h ahead: linear lag model MAE 1.32 vs 1.73 seasonal naive, 3.49 moving average, 4.51 naive |
+| 016 | [Image denoising compared](days/016-image-denoising) | Gaussian noise: non-local means 32.2 dB PSNR (vs 28.3 bilateral); salt & pepper: median 29.0 dB, SSIM 0.97 |
 
 ## Run any day
 
