@@ -20,7 +20,7 @@ Each day must run on CPU in under ~2 minutes, use only pip packages and built-in
 - [x] 014 Contours and shape classification (circle / square / triangle)
 - [x] 015 Time-series forecasting baseline: naive vs moving average vs linear model
 - [x] 016 Image denoising: Gaussian, median, bilateral, non-local means compared
-- [ ] 017 Feature importance and SHAP-style explanations with permutation importance
+- [x] 017 Feature importance and SHAP-style explanations with permutation importance
 - [ ] 018 Background subtraction (MOG2) on a generated video
 - [ ] 019 Text classification with TF-IDF + linear model on a small generated corpus
 - [ ] 020 Calibrated probabilities: reliability diagram before and after calibration
