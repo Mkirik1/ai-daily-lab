@@ -29,6 +29,7 @@ Experiments are built together with Claude (Anthropic) as an AI pair programmer;
 | 017 | [Feature importance: MDI vs permutation + local explanations](days/017-permutation-importance) | MDI gives pure noise ~0.04 (same as real x3) and a correlated copy 0.224; test permutation importance puts noise at ~0 and ranks x0 > x1 > x2 > x3 |
 | 018 | [Background subtraction (MOG2) on a generated video](days/018-background-subtraction-mog2) | MOG2 without shadows + cleanup: F1 0.967 vs 0.826 running average; absorbs a parked car within 18 frames |
 | 019 | [Text classification with TF-IDF + linear model](days/019-tfidf-text-classification) | Random split says F1 1.000, unseen phrasing 0.625; at 10% typos char n-grams keep 0.560 vs 0.484 for words |
+| 020 | [Calibrated probabilities: reliability diagrams](days/020-probability-calibration) | Sigmoid calibration cuts gradient boosting ECE 0.148 → 0.018 and decision cost 1.27 → 0.94; already-calibrated models gain nothing |
 
 ## Run any day
 
