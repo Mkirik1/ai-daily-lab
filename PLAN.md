@@ -25,7 +25,7 @@ Each day must run on CPU in under ~2 minutes, use only pip packages and built-in
 - [x] 019 Text classification with TF-IDF + linear model on a small generated corpus
 - [x] 020 Calibrated probabilities: reliability diagram before and after calibration
 - [x] 021 Morphological operations: cleaning a binary mask
-- [ ] 022 Cross-validation done right: data leakage demo
+- [x] 022 Cross-validation done right: data leakage demo
 - [ ] 023 Perspective transform: "scan" a document photo (synthetic)
 - [ ] 024 Clustering compared: k-means, DBSCAN, agglomerative
 - [ ] 025 Hand-pose style keypoint smoothing: moving average vs Kalman filter on noisy tracks

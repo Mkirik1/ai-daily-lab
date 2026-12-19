@@ -31,6 +31,7 @@ Experiments are built together with Claude (Anthropic) as an AI pair programmer;
 | 019 | [Text classification with TF-IDF + linear model](days/019-tfidf-text-classification) | Random split says F1 1.000, unseen phrasing 0.625; at 10% typos char n-grams keep 0.560 vs 0.484 for words |
 | 020 | [Calibrated probabilities: reliability diagrams](days/020-probability-calibration) | Sigmoid calibration cuts gradient boosting ECE 0.148 → 0.018 and decision cost 1.27 → 0.94; already-calibrated models gain nothing |
 | 021 | [Morphology: cleaning a binary mask](days/021-morphology-mask-cleanup) | Open → close + area filter: IoU 0.945 vs 0.813 raw at noise 45, exact part count; a 7×7 kernel erases the 4 px bracket |
+| 022 | [Cross-validation done right: data leakage](days/022-cv-data-leakage) | Feature selection before CV: 0.89 on pure noise vs 0.53 in a Pipeline (truth 0.49); KFold 0.99 vs GroupKFold 0.79 (new machines 0.72) |
 
 ## Run any day
 
