@@ -32,6 +32,7 @@ Every day runs on a laptop CPU in a couple of minutes, so anyone can reproduce i
 | 021 | [Morphology: cleaning a binary mask](days/021-morphology-mask-cleanup) | Open → close + area filter: IoU 0.945 vs 0.813 raw at noise 45, exact part count; a 7×7 kernel erases the 4 px bracket |
 | 022 | [Cross-validation done right: data leakage](days/022-cv-data-leakage) | Feature selection before CV: 0.89 on pure noise vs 0.53 in a Pipeline (truth 0.49); KFold 0.99 vs GroupKFold 0.79 (new machines 0.72) |
 | 023 | [Perspective transform: "scan" a document photo](days/023-perspective-document-scan) | Otsu page mask + line-fit corners: 0.5 px corner error, NCC 0.80 vs 0.92 oracle; Canny contours fail on 33/90 photos, no warp gives NCC ≈ 0 |
+| 024 | [Clustering compared: k-means, DBSCAN, agglomerative](days/024-clustering-compared) | DBSCAN (k-NN eps rule) mean ARI 0.94 over 5 shapes vs Ward 0.69, k-means 0.58; single link is perfect on moons/circles but fails on touching blobs |
 
 ## Run any day
 
