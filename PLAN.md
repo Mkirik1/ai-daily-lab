@@ -28,7 +28,7 @@ Each day must run on CPU in under ~2 minutes, use only pip packages and built-in
 - [x] 022 Cross-validation done right: data leakage demo
 - [x] 023 Perspective transform: "scan" a document photo (synthetic)
 - [x] 024 Clustering compared: k-means, DBSCAN, agglomerative
-- [ ] 025 Hand-pose style keypoint smoothing: moving average vs Kalman filter on noisy tracks
+- [x] 025 Hand-pose style keypoint smoothing: moving average vs Kalman filter on noisy tracks
 - [ ] 026 Imbalanced data: class weights vs oversampling, PR curves
 - [ ] 027 Histogram equalisation and CLAHE on low-light images
 - [ ] 028 Recommender baseline: matrix factorisation on a toy ratings matrix
