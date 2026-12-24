@@ -35,6 +35,7 @@ Every day runs on a laptop CPU in a couple of minutes, so anyone can reproduce i
 | 024 | [Clustering compared: k-means, DBSCAN, agglomerative](days/024-clustering-compared) | DBSCAN (k-NN eps rule) mean ARI 0.94 over 5 shapes vs Ward 0.69, k-means 0.58; single link is perfect on moons/circles but fails on touching blobs |
 | 025 | [Keypoint smoothing: moving average vs Kalman filter](days/025-keypoint-smoothing) | Constant-velocity Kalman + outlier gating: RMSE 5.4 px vs 8.7 EMA, 8.9 moving average, 11.2 raw, with ~0 lag; offline RTS smoother 2.6 px |
 | 026 | [Imbalanced data: class weights vs oversampling, PR curves](days/026-imbalanced-data) | With a tuned threshold the plain model ties oversampling (F1 0.47); class weights / SMOTE drop PR-AUC to 0.40 / 0.42 vs 0.47–0.48; F1 at 0.5 ranges 0.28–0.46 |
+| 027 | [Histogram equalisation and CLAHE on low-light images](days/027-histogram-equalisation-clahe) | Noise is the real problem: global HE gives noise std 42 and edge F1 0.31; bilateral denoise + gamma + CLAHE reaches SSIM 0.66 / edge F1 0.82 vs 0.24 / 0.33 for CLAHE alone |
 
 ## Run any day
 

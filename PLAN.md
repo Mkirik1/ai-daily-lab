@@ -30,7 +30,7 @@ Each day must run on CPU in under ~2 minutes, use only pip packages and built-in
 - [x] 024 Clustering compared: k-means, DBSCAN, agglomerative
 - [x] 025 Hand-pose style keypoint smoothing: moving average vs Kalman filter on noisy tracks
 - [x] 026 Imbalanced data: class weights vs oversampling, PR curves
-- [ ] 027 Histogram equalisation and CLAHE on low-light images
+- [x] 027 Histogram equalisation and CLAHE on low-light images
 - [ ] 028 Recommender baseline: matrix factorisation on a toy ratings matrix
 - [ ] 029 Zero-trust style trust score: logistic model with explanations on synthetic access logs
 - [ ] 030 Sliding-window object detection with HOG + linear SVM (toy)
