@@ -37,6 +37,7 @@ Every day runs on a laptop CPU in a couple of minutes, so anyone can reproduce i
 | 026 | [Imbalanced data: class weights vs oversampling, PR curves](days/026-imbalanced-data) | With a tuned threshold the plain model ties oversampling (F1 0.47); class weights / SMOTE drop PR-AUC to 0.40 / 0.42 vs 0.47–0.48; F1 at 0.5 ranges 0.28–0.46 |
 | 027 | [Histogram equalisation and CLAHE on low-light images](days/027-histogram-equalisation-clahe) | Noise is the real problem: global HE gives noise std 42 and edge F1 0.31; bilateral denoise + gamma + CLAHE reaches SSIM 0.66 / edge F1 0.82 vs 0.24 / 0.33 for CLAHE alone |
 | 028 | [Recommender baseline: matrix factorisation on a toy ratings matrix](days/028-matrix-factorisation-recommender) | Biased MF (SGD) test RMSE 0.817 vs 1.160 biases-only, precision@10 0.92 vs 0.47 popularity; ALS is 45× faster and best at the true rank (k=4: 0.774) |
+| 029 | [Zero-trust style trust score: logistic model with explanations on synthetic access logs](days/029-zero-trust-trust-score) | Logistic ROC-AUC 0.994 / PR-AUC 0.953 vs 0.992 / 0.944 for gradient boosting; deny < 50 stops 87.6% of attacks at 0.2% of benign, with a per-request explanation |
 
 ## Run any day
 
