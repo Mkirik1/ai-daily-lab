@@ -39,6 +39,7 @@ Every day runs on a laptop CPU in a couple of minutes, so anyone can reproduce i
 | 028 | [Recommender baseline: matrix factorisation on a toy ratings matrix](days/028-matrix-factorisation-recommender) | Biased MF (SGD) test RMSE 0.817 vs 1.160 biases-only, precision@10 0.92 vs 0.47 popularity; ALS is 45× faster and best at the true rank (k=4: 0.774) |
 | 029 | [Zero-trust style trust score: logistic model with explanations on synthetic access logs](days/029-zero-trust-trust-score) | Logistic ROC-AUC 0.994 / PR-AUC 0.953 vs 0.992 / 0.944 for gradient boosting; deny < 50 stops 87.6% of attacks at 0.2% of benign, with a per-request explanation |
 | 030 | [Sliding-window object detection with HOG + linear SVM (toy)](days/030-hog-svm-sliding-window) | AP@0.5 0.992 on 127 rings in 40 cluttered scenes; at score 0.5 precision 0.984 / recall 0.984 with 2 false positives, about 1 s per 192×192 scene |
+| 031 | [Q-learning on a grid world](days/031-q-learning-grid-world) | Q-learning return −4.87 vs −4.70 optimum (value iteration), 99.9% goal rate after 3,000 episodes; SARSA −4.78 |
 
 ## Run any day
 
