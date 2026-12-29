@@ -40,6 +40,7 @@ Every day runs on a laptop CPU in a couple of minutes, so anyone can reproduce i
 | 029 | [Zero-trust style trust score: logistic model with explanations on synthetic access logs](days/029-zero-trust-trust-score) | Logistic ROC-AUC 0.994 / PR-AUC 0.953 vs 0.992 / 0.944 for gradient boosting; deny < 50 stops 87.6% of attacks at 0.2% of benign, with a per-request explanation |
 | 030 | [Sliding-window object detection with HOG + linear SVM (toy)](days/030-hog-svm-sliding-window) | AP@0.5 0.992 on 127 rings in 40 cluttered scenes; at score 0.5 precision 0.984 / recall 0.984 with 2 false positives, about 1 s per 192×192 scene |
 | 031 | [Q-learning on a grid world](days/031-q-learning-grid-world) | Q-learning return −4.87 vs −4.70 optimum (value iteration), 99.9% goal rate after 3,000 episodes; SARSA −4.78 |
+| 032 | [Fairness in RL: waiting-time reward on a traffic light](days/032-fair-traffic-light) | Fair reward cuts the side street's worst wait 38 → 28 steps vs a queue-only reward; mean wait 2.2 → 2.3 |
 
 ## Run any day
 
