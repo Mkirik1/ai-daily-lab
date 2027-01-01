@@ -38,4 +38,4 @@ Each day must run on CPU in under ~2 minutes, use only pip packages and built-in
 - [x] 032 Fairness in RL: waiting-time fairness reward on a toy traffic light
 - [x] 033 Sequence model on keypoint-like sequences: GRU vs 1D-CNN (PyTorch if installed, else NumPy)
 - [x] 034 Image hashing for near-duplicate detection
-- [ ] 035 Hyperparameter search: grid vs random vs successive halving
+- [x] 035 Hyperparameter search: grid vs random vs successive halving

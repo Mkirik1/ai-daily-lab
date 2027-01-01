@@ -43,6 +43,7 @@ Every day runs on a laptop CPU in a couple of minutes, so anyone can reproduce i
 | 032 | [Fairness in RL: waiting-time reward on a traffic light](days/032-fair-traffic-light) | Fair reward cuts the side street's worst wait 38 → 28 steps vs a queue-only reward; mean wait 2.2 → 2.3 |
 | 033 | [GRU vs 1D-CNN on keypoint sequences](days/033-gru-vs-cnn-keypoints) | Both ~98% on 6 gestures (flat logistic regression 18%); on later-onset gestures CNN keeps 0.985 vs GRU 0.948 |
 | 034 | [Image hashing for near-duplicate detection](days/034-image-hashing-near-duplicates) | pHash best: AUC 1.000, 99.5% recall at 1% FPR; 6% crop is hardest (aHash recall 87%, dHash/pHash 97.5%) |
+| 035 | [Hyperparameter search: grid vs random vs successive halving](days/035-hyperparameter-search) | All reach 0.980 test acc on digits SVM; successive halving ~6× faster than 8×8 grid (1.1 s vs 7.0 s) |
 
 ## Run any day
 
