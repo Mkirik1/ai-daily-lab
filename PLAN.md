@@ -39,3 +39,13 @@ Each day must run on CPU in under ~2 minutes, use only pip packages and built-in
 - [x] 033 Sequence model on keypoint-like sequences: GRU vs 1D-CNN (PyTorch if installed, else NumPy)
 - [x] 034 Image hashing for near-duplicate detection
 - [x] 035 Hyperparameter search: grid vs random vs successive halving
+- [x] 036 Camera calibration from synthetic chessboard views: recover intrinsics and lens distortion
+- [ ] 037 Predictive maintenance: remaining-useful-life regression on synthetic sensor degradation
+- [ ] 038 Gaussian process regression: uncertainty bands with different kernels
+- [ ] 039 Watershed segmentation of touching objects (synthetic coins)
+- [ ] 040 Multi-armed bandits: epsilon-greedy vs UCB vs Thompson sampling
+- [ ] 041 Autoencoder anomaly detection on digits (MLP reconstruction error)
+- [ ] 042 Kalman filter vs particle filter for 2D object tracking
+- [ ] 043 Stereo block matching: depth from a synthetic stereo pair
+- [ ] 044 Concept drift detection in a sensor stream: Page-Hinkley vs sliding-window test
+- [ ] 045 Semi-supervised learning: label spreading with 1% labels on digits

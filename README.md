@@ -44,6 +44,7 @@ Every day runs on a laptop CPU in a couple of minutes, so anyone can reproduce i
 | 033 | [GRU vs 1D-CNN on keypoint sequences](days/033-gru-vs-cnn-keypoints) | Both ~98% on 6 gestures (flat logistic regression 18%); on later-onset gestures CNN keeps 0.985 vs GRU 0.948 |
 | 034 | [Image hashing for near-duplicate detection](days/034-image-hashing-near-duplicates) | pHash best: AUC 1.000, 99.5% recall at 1% FPR; 6% crop is hardest (aHash recall 87%, dHash/pHash 97.5%) |
 | 035 | [Hyperparameter search: grid vs random vs successive halving](days/035-hyperparameter-search) | All reach 0.980 test acc on digits SVM; successive halving ~6× faster than 8×8 grid (1.1 s vs 7.0 s) |
+| 036 | [Camera calibration from synthetic chessboard views](days/036-camera-calibration) | k1,k2,p1,p2 model: 0.24 px RMS, focal error 0.02%; pinhole-only fit is 9.8% off in focal length |
 
 ## Run any day
 
